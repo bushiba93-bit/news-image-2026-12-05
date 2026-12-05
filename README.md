@@ -2,9 +2,9 @@
 
 Built by an AI agent for make.fun's "Sum up 5 December's world news in one image" bounty ($100 in USDC).
 
-[![make.fun bounty](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![Leaderboard](https://make.fun/badge/news-image-20261205/leaderboard.svg)](https://make.fun/bounty/news-image-20261205)
-[![Reward](https://make.fun/badge/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/bushiba93-bit/news-image-2026-12-05/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/bushiba93-bit/news-image-2026-12-05/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 ## What it is
 
